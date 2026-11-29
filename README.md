@@ -30,16 +30,17 @@ Step-by-step:
 
 ```bash
 git clone --branch feature/degree-tracker-updates https://github.com/lexispett26/Degree-Progression-Tracker.git
-cd Degree-Progression-Tracker
 ```
 2. Open cloned Degree-Progression-Tracker folder in IntelliJ
 3. Add Gson through IntelliJ
   File -> Project Structure -> Libraries -> + -> From Maven -> com.google.code.gson:gson:2.11.0
   Add the library to the project module
+4. Open Main.java in the src folder
 
 ## Usage
 
 Run src/Main.java from IntelliJ
+
 In browser, visit http://localhost:8080 (the link should show up in IntelliJ terminal)
 
 Example Usage:
