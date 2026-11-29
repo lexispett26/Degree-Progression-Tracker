@@ -12,7 +12,7 @@ It takes data directly from myPurduePlan that I personalized into docs/my_plan.j
 
 NOTE: system diagram represents original plan and some small adjustments have been made.
 
-![System diagram](docs/image.png)
+![System diagram](docs/system_diagram.png)
 
 ## Tech Stack
 
@@ -48,12 +48,18 @@ Example Usage:
 3. Check 'Completed' checkbox besinde STAT 42000
 4. Watch the credit counters change for total, average, and ISB credits throughout these selections.
 
+## Demo
+
+https://vimeo.com/1250743621/24aa66aa56?share=copy&fl=sv&fe=ci
+
 ## Roadmap
 
-For the Future:
-
-- Get rid of duplicate classes from the 2 majors
-- Use the API to show prerequisites for each required class
+- [x] created JSON that contains requirements for both majors
+- [x] Created a website interface to display requirements
+- [x] Added dropdowns and completion checkboxes with automatic updating to credit counts
+- [x] Allowed for requiremetns with 2 course choices
+- [ ] Get rid of duplicate classes from the 2 majors
+- [ ] Use the API to show prerequisites for each required class
 
 
 ## Author
